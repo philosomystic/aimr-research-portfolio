@@ -11,6 +11,7 @@ const menuItems={
     ['Extended HAIDR Overview','/research/haidr/'],
     ['Full Scholarly Paper','/research/scholarly-paper/'],
     ['Research Sites & Studies','/research/sites/'],
+    ['Study 0','/research/study-0/'],
     ['Research Landscape','/research/human-ai-development-research-landscape/'],
     ['All Research','/research/',true]
   ],
