@@ -3,8 +3,10 @@ const nav=document.querySelector('.site-header .nav');
 const menuItems={
   Philosophy:[
     ['Philosophy of Human–AI Futures','/philosophy/'],
+    ['Master Philosophical Argument','/philosophy/master-argument/'],
+    ['Atlas of Human–AI Possibility','/philosophy/atlas-human-ai-futures/'],
     ['Benevolent Governance and the Right to Revise','/philosophy/benevolent-governance/'],
-    ['Master Philosophical Argument','/philosophy/master-argument/']
+    ['Human–AI Developmental Research (HAIDR)','/research/']
   ],
   Research:[
     ['5-Minute HAIDR Overview','/research/5-minute-overview/'],
