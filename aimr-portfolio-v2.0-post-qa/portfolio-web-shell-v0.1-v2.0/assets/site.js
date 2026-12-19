@@ -6,6 +6,7 @@ const menuItems={
     ['Philosophical Program','/philosophy/'],
     ['Generativity, Human Agency, and the Transformation of Possibility','/philosophy/generativity/'],
     ['Master Philosophical Argument','/philosophy/master-argument/'],
+    ['Research Landscape of AI Perspectives','/philosophy/research-landscape/'],
     ['Atlas of Human–AI Possibility','/philosophy/atlas-human-ai-futures/'],
     ['Benevolent Governance and the Right to Revise','/philosophy/benevolent-governance/'],
     ['Human–AI Developmental Research (HAIDR)','/research/']
@@ -16,7 +17,7 @@ const menuItems={
     ['Full Scholarly Paper','/research/scholarly-paper/'],
     ['Research Sites & Studies','/research/sites/'],
     ['Study 0','/research/study-0/'],
-    ['Research Landscape','/research/human-ai-development-research-landscape/'],
+    ['HAIDR Research Landscape','/research/human-ai-development-research-landscape/'],
     ['All Research','/research/',true]
   ],
   About:[
