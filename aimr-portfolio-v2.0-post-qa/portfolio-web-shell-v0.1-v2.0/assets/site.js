@@ -2,7 +2,8 @@
 const nav=document.querySelector('.site-header .nav');
 const menuItems={
   Philosophy:[
-    ['Philosophy of Human–AI Futures','/philosophy/'],
+    ['PHF Overview','/philosophy/overview/'],
+    ['Philosophical Program','/philosophy/'],
     ['Generativity, Human Agency, and the Transformation of Possibility','/philosophy/generativity/'],
     ['Master Philosophical Argument','/philosophy/master-argument/'],
     ['Atlas of Human–AI Possibility','/philosophy/atlas-human-ai-futures/'],
